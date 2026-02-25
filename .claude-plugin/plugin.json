@@ -1,0 +1,8 @@
+{
+  "name": "equity-note",
+  "description": "Generates professional equity research notes as self-contained HTML documents. Uses Daloopa MCP for financial data with full citation links. Produces institutional-grade deep dive analysis covering financials, cost structure, catalysts, bull/bear framework, and monitoring checklist for any public company.",
+  "author": {
+    "name": "Thomas Li"
+  },
+  "version": "1.0.0"
+}
